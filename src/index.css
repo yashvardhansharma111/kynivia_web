@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+
+  body {
+    @apply bg-ink-900 text-white antialiased;
+  }
+
+  ::selection {
+    background: rgba(0, 212, 255, 0.3);
+  }
+}
+
+@layer components {
+  /* Card surface used across every section */
+  .k-card {
+    @apply rounded-2xl border border-ink-600 bg-ink-800;
+  }
+
+  /* The accent wash reused from the app's AI Report / plan hero cards */
+  .k-gradient {
+    background-image: linear-gradient(
+      135deg,
+      rgba(0, 212, 255, 0.20) 0%,
+      rgba(0, 212, 255, 0.06) 45%,
+      rgba(0, 212, 255, 0) 100%
+    );
+  }
+
+  .k-eyebrow {
+    @apply inline-flex items-center gap-2 rounded-lg border border-brand-edge bg-brand-dim
+           px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-brand;
+  }
+
+  .k-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand px-7 py-3.5
+           font-bold text-ink-900 transition hover:brightness-110 active:brightness-95;
+  }
+
+  .k-btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-brand-edge
+           bg-brand-dim px-7 py-3.5 font-semibold text-brand transition hover:bg-brand/20;
+  }
+
+  /* Hairline gradient rule used between sections */
+  .k-rule {
+    background-image: linear-gradient(
+      90deg,
+      transparent,
+      rgba(0, 212, 255, 0.35),
+      transparent
+    );
+  }
+}
