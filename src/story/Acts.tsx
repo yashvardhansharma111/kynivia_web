@@ -196,7 +196,7 @@ export function ActOffline() {
 const TIERS = [
   {
     name: 'Free',
-    price: '£0',
+    price: '₹0',
     period: 'forever',
     features: [
       'Adaptive plans',
@@ -209,7 +209,7 @@ const TIERS = [
   },
   {
     name: 'Premium',
-    price: '£6',
+    price: '₹299',
     period: 'per month',
     features: [
       'Everything in Free',
